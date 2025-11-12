@@ -1,4 +1,3 @@
-# File: src/library.py
 from datetime import datetime, timedelta
 from .book import Book
 from .borrower import Borrower, BorrowedRecord

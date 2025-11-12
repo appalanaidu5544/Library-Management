@@ -1,4 +1,3 @@
-# File: src/borrower.py
 from datetime import datetime
 
 class BorrowedRecord:

@@ -1,7 +1,3 @@
-# Project: VENHAN Library Management (Python)
-# Files included below. Save each section to the corresponding file path.
-
-# File: src/book.py
 class Book:
     def __init__(self, title: str, author: str, isbn: str, genre: str, quantity: int = 1):
         self.title = title.strip()

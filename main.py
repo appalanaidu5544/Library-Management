@@ -1,5 +1,3 @@
-# File: main.py (entry point)
-# Place this at project root. It imports src as package (run with PYTHONPATH or from project root).
 import sys
 from datetime import datetime
 
@@ -127,6 +125,4 @@ def main():
 
 
 if __name__ == '__main__':
-    # Simple check so that src is importable when running main.py from project root
-    # Run with: python main.py (project root should contain main.py and folder src/)
     main()
